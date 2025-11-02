@@ -1,0 +1,9 @@
+sources:
+  - name: raw
+    database: DBTPRAC
+    schema: RAW
+    tables:
+      - name: customers
+      - name: orders
+      - name: orderitems
+      - name: employees
